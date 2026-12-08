@@ -39,3 +39,6 @@ yarn-error.log*
 # Resume: the phone number and the private PDF stay local
 resume/.phone
 resume/*_private.pdf
+
+# Netlify CLI state
+.netlify/

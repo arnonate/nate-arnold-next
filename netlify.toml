@@ -2,3 +2,7 @@
 [build]
   command = ""
   publish = "public"
+
+# Overrides the NODE_VERSION set in the Netlify UI, which pins Node 14.
+[build.environment]
+  NODE_VERSION = "22"
