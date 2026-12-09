@@ -168,11 +168,19 @@
     .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
     .card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
 
-    .project { display: grid; grid-template-columns: 1fr 240px; gap: 32px; padding: 28px; }
+    .project { display: grid; grid-template-columns: 1fr 380px; gap: 32px; padding: 28px; }
     .project p { margin: 0 0 12px; }
     .project .project-tag { font: 14px/1.4 var(--mono); color: var(--cyan); margin-bottom: 14px; }
     .project .actions { margin-top: 20px; }
-    .project-stack { align-content: start; }
+    .shot {
+      display: block; margin: 0 0 16px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; text-decoration: none;
+      background: var(--panel-2); box-shadow: 0 20px 50px -25px rgba(94, 234, 212, 0.4);
+      transition: border-color 0.25s;
+    }
+    .shot:hover { border-color: color-mix(in srgb, var(--violet) 60%, var(--line)); }
+    .shot .bar { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-bottom: 1px solid var(--line); font: 11px/1 var(--mono); color: var(--dim); }
+    .shot .dots i { width: 8px; height: 8px; }
+    .shot img { display: block; width: 100%; height: auto; }
 
     .now { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .now .card h3 a { color: var(--text); }
@@ -295,8 +303,14 @@
             <a class="button" href="https://github.com/arnonate/family-phases">Source on GitHub</a>
           </div>
         </div>
-        <div class="chips project-stack">
-          <span>Next.js</span><span>Supabase</span><span>Postgres RLS</span><span>Vercel cron</span><span>Vitest</span><span>GitHub Actions</span>
+        <div>
+          <a class="shot" href="https://family-phases.vercel.app" aria-label="Open Family Phases">
+            <span class="bar"><span class="dots"><i></i><i></i><i></i></span>family-phases.vercel.app</span>
+            <img src="/family-phases.jpg" alt="The Family Phases landing page: &ldquo;Two homes. One calendar.&rdquo; beside a two-week custody calendar drawn with moon phases" width="960" height="405" loading="lazy">
+          </a>
+          <div class="chips">
+            <span>Next.js</span><span>Supabase</span><span>Postgres RLS</span><span>Vercel cron</span><span>Vitest</span><span>GitHub Actions</span>
+          </div>
         </div>
       </article>
     </section>
